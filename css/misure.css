@@ -1,0 +1,28 @@
+/* ProgettoGiano — misure.css (Spoke 2: measurements + checklist) */
+
+.hero-compact {
+  background: var(--cream);
+  border-bottom: 1px solid var(--beige-deep);
+  padding: var(--sp-section) 0 var(--sp-section-sm);
+}
+.hero-compact h1 { font-size: 40px; }
+.hero-compact .lead { max-width: 720px; }
+
+.checklist-group { margin-bottom: var(--sp-xl); }
+.checklist-group h3 { margin-top: 0; }
+.checklist-group ol { list-style: none; padding: 0; counter-reset: none; }
+.checklist-group li {
+  display: flex;
+  gap: var(--sp-sm);
+  align-items: flex-start;
+  padding: var(--sp-xs) 0;
+  border-bottom: 1px solid var(--hairline-soft);
+}
+.checklist-group .icon { color: #1a7f37; margin-top: 3px; }
+
+.download-panel { text-align: center; }
+.download-panel .button-secondary { background: var(--canvas); }
+
+@media (max-width: 768px) {
+  .hero-compact h1 { font-size: 30px; }
+}

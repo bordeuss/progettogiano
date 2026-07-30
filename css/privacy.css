@@ -1,0 +1,15 @@
+/* ProgettoGiano — privacy.css */
+
+.hero-compact {
+  background: var(--cream);
+  border-bottom: 1px solid var(--beige-deep);
+  padding: var(--sp-section) 0 var(--sp-section-sm);
+}
+.hero-compact h1 { font-size: 40px; }
+.legal h2 { font-size: 24px; margin-top: var(--sp-xxl); }
+.legal h3 { font-size: 18px; }
+.legal-updated { font-size: 13px; color: var(--steel); }
+
+@media (max-width: 768px) {
+  .hero-compact h1 { font-size: 30px; }
+}

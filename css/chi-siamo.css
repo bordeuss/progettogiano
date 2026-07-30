@@ -1,0 +1,42 @@
+/* ProgettoGiano — chi-siamo.css */
+
+.hero-compact {
+  background: var(--cream);
+  border-bottom: 1px solid var(--beige-deep);
+  padding: var(--sp-section) 0 var(--sp-section-sm);
+}
+.hero-compact h1 { font-size: 40px; }
+.hero-compact .lead { max-width: 720px; }
+
+.author-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: var(--sp-xxl);
+  align-items: start;
+}
+.author-layout .img-placeholder { margin: 0; }
+
+.method-grid .card h3 {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-xs);
+  margin-top: 0;
+  font-size: 18px;
+}
+.method-grid .card .icon { color: var(--primary); }
+
+.stats-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--sp-lg);
+  text-align: center;
+  margin: var(--sp-xl) 0;
+}
+.stats-strip .stat-display { color: var(--primary); display: block; }
+.stats-strip p { font-size: 14px; color: var(--slate); margin: var(--sp-xs) 0 0; }
+
+@media (max-width: 768px) {
+  .hero-compact h1 { font-size: 30px; }
+  .author-layout { grid-template-columns: 1fr; }
+  .stats-strip { grid-template-columns: 1fr; }
+}
